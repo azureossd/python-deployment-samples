@@ -9,7 +9,7 @@ pygments==2.21.0
 pyramid==2.1
 pyramid-debugtoolbar==4.13
 pyramid-jinja2==2.11
-pyramid-mako==1.1.0
+pyramid-mako==1.2
 repoze.lru==0.8
 translationstring==1.4
 venusian==3.1.1
